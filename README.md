@@ -3,7 +3,7 @@
 Actividad 4.1. Diseño, entrenamiento y despliegue de un modelo inteligente en entorno simulado o productivo.
 Aprendizaje Automatico Avanzado, Unidad 4. Maestria en Inteligencia Artificial.
 
-Autor: Simon sandoval catalan
+Autor: Simon Sandoval Catalan
 
 ## Descripcion
 
@@ -30,6 +30,7 @@ y lo guarda en data/original. La version limpia se guarda en data/limpio.
 - documentacion: reporte de la actividad
 - modelos: modelo final de Naive Bayes (modelo_toxicidad_nb.joblib)
 - notebooks/pipeline_toxicidad.ipynb: pipeline completo
+- notebooks/diagnostico_palabras.py: diagnostico del aporte de cada palabra a la prediccion
 - resultados/graficas: graficas generadas por el notebook
 - resultados/capturas: capturas de la aplicacion
 - requirements.txt: librerias y versiones
@@ -60,6 +61,10 @@ y lo guarda en data/original. La version limpia se guarda en data/limpio.
        python app/app.py
 
    y abrir en el navegador la direccion que aparece (http://127.0.0.1:7860).
+
+5. Para ver el diagnostico de palabras (requiere haber corrido antes el notebook):
+
+       python notebooks/diagnostico_palabras.py
 
 ## Como probar la interfaz
 
